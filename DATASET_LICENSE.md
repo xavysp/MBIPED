@@ -14,35 +14,36 @@ are licensed under the
 
 ## In short
 
-You **may**, for non-commercial purposes (such as academic research, teaching,
-scientific publications, or personal experimentation):
+You are welcome, for non-commercial purposes (such as academic research,
+teaching, scientific publications, or personal experimentation), to:
 
 - use, copy and redistribute the dataset;
 - modify it, augment it, and build upon it.
 
-Under these conditions:
+We only ask that you follow these conditions:
 
-- **Attribution**: you must cite the BIPED papers (see the *Citation* section of
+- **Attribution**: please cite the BIPED papers (see the *Citation* section of
   the README) and indicate whether changes were made.
-- **NonCommercial**: you may **not** use the dataset, or any part or derivative
-  of it, for commercial purposes. This includes using it to train, fine-tune or
-  evaluate models for commercial products or services. For commercial licensing,
-  contact the authors.
+- **NonCommercial**: the dataset, and any part or derivative of it, may not be
+  used for commercial purposes. This includes training, fine-tuning or
+  evaluating models for commercial products or services. If you are interested
+  in a commercial use, please contact the authors.
 
 ## Privacy and takedown
 
-The images were captured in public outdoor areas of a city. If you appear in any
-image, or believe any image infringes your privacy or other rights, please
-contact us (https://xavysp.github.io) and the image will be removed promptly.
-Users of the dataset agree not to use it to identify or track individuals.
+The images were taken in public outdoor areas of a city, and people or vehicles
+may appear incidentally. We respect everyone's privacy, so by using the dataset
+you agree not to use it to identify, track or profile individuals.
 
-Users who have downloaded the dataset are asked to delete removed images from
-their copies.
+If you appear in any image, or believe an image affects your privacy or other
+rights, please contact us (https://xavysp.github.io) and we will gladly remove
+it as soon as possible. If an image is removed, we kindly ask users who have
+downloaded the dataset to delete it from their copies as well.
 
 ## No warranty
 
-The dataset is provided for research purposes "as is", without warranty of any
-kind. The authors accept no liability for any claim, damages or other
+The dataset is shared for research purposes "as is", without warranty of any
+kind. The authors cannot be held liable for any claim, damages or other
 consequence arising from its use.
 
 ## Scope
@@ -55,5 +56,5 @@ This license covers the **data only**. Separately, under the MIT License (see
   trained on BIPED. As an exception to the NonCommercial term above, the
   authors grant these released checkpoints under MIT. That exception covers
   only those checkpoints. It does not cover the dataset or models trained by
-  others on the dataset. Commercial use of the checkpoints is at the user's
-  own risk; see the README for cautions.
+  others on the dataset. If you plan a commercial use of the checkpoints,
+  please read the notes in the README first.

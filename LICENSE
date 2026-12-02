@@ -23,19 +23,19 @@ SOFTWARE.
 ---------------------------------------------------------------------------
 SCOPE
 
-This MIT License applies ONLY to:
+This MIT License applies to:
   1. the source code in this repository (main.py, data_augmentation.py), and
   2. the pretrained model checkpoints (weights) released by the authors that
      were trained on the BIPED / BIPEDv2 dataset.
 
-It does NOT apply to the BIPED / BIPEDv2 dataset itself (images, edge
-annotations, augmented or derived data) or to figs/BIPED_banner.png. Those are
-licensed under CC BY-NC 4.0 (non-commercial use only); see DATASET_LICENSE.md.
+It does not apply to the BIPED / BIPEDv2 dataset itself (images, edge
+annotations, augmented or derived data) or to figs/BIPED_banner.png. These are
+licensed under CC BY-NC 4.0 for non-commercial use; see DATASET_LICENSE.md.
 
-NOTICE FOR THE CHECKPOINTS
+A NOTE ON THE CHECKPOINTS
 The checkpoints were trained on images of public city spaces collected for
-academic research purposes. They are research models provided "AS IS", as
-stated above. Any commercial use of the checkpoints is at the user's own risk;
-users are solely responsible for assessing suitability and compliance with the
-laws that apply to them (including data-protection and AI regulations). The
-license to the checkpoints grants no rights to the dataset.
+academic research. They are research models, provided "as is" as stated
+above. If you use them commercially, please assess whether they suit your
+needs and comply with the laws that apply to you (including data-protection
+and AI regulations); such use is at your own discretion and responsibility.
+The license to the checkpoints does not grant any rights to the dataset.
